@@ -4,8 +4,8 @@ from __future__ import annotations
 """        
 === System Information ===
 Python version                 3.11.13        
-macOS Apple                    Tahos 
-Apple                          M1
+macOS Apple                    Tahoe 26.5 
+Apple MacBook Pro              M1
 """
 
 
@@ -111,8 +111,8 @@ except Exception:
 # ============================================================
 # Konfiguracija
 # ============================================================
-CSV_PATH = "/Users/4c/Desktop/GHQ/data/loto7_4620_k41.csv"
-OUT_TXT = "/Users/4c/Desktop/GHQ/KvantniRegresor/loto_keras3D_LSTM_v2_predikcija.txt"
+CSV_PATH = "/data/loto7_4620_k41.csv"
+OUT_TXT = "/loto_keras3D_LSTM_v2_predikcija.txt"
 
 N_MIN, N_MAX = 1, 39
 K = 7
@@ -481,12 +481,12 @@ print()
    (slučajan baseline ≈ 1.256 hits/7)
 
 🎯 Predikcija SLEDEĆEG kola:
-      BiLSTM_best      -> [8, 15, 23, 25, 31, 34, 37]
-      BiLSTM_final     -> [5, 8, 10, 15, 26, 31, 34]
-      GRU_best         -> [7, 15, 23, 25, 31, 33, 34]
-      GRU_final        -> [1, 10, 13, 23, 26, 30, 36]
-   🏁 ENSEMBLE_best    -> [8, 15, 23, 25, 31, 34, 37]
-   🏁 ENSEMBLE_final   -> [1, 2, 10, 25, 26, 30, 36]
+      BiLSTM_best      -> [8, x, 23, y, 31, z, 37]
+      BiLSTM_final     -> [5, x, 10, y, 26, z, 34]
+      GRU_best         -> [7, x, 23, y, 31, z, 34]
+      GRU_final        -> [1, x, 13, y, 26, z, 36]
+   🏁 ENSEMBLE_best    -> [8, x, 23, y, 31, z, 37]
+   🏁 ENSEMBLE_final   -> [1, x, 10, y, 26, z, 36]
 
 ✅ BiLSTM_best      validan (suma=173, neparnih=5/7, niskih(≤19)=2/7, raspon=29).
 ✅ BiLSTM_final     validan (suma=129, neparnih=3/7, niskih(≤19)=4/7, raspon=29).
