@@ -1,8 +1,8 @@
 
 --- 24.05.2026_15.09.49 (seed=39, N=4620, epochs=4620) ---
-BiLSTM_best      -> [8, 15, 23, 25, 31, 34, 37]  (suma=173, neparnih=5/7, niskih(≤19)=2/7, raspon=29)
-BiLSTM_final     -> [5, 8, 10, 15, 26, 31, 34]  (suma=129, neparnih=3/7, niskih(≤19)=4/7, raspon=29)
-GRU_best         -> [7, 15, 23, 25, 31, 33, 34]  (suma=168, neparnih=6/7, niskih(≤19)=2/7, raspon=27)
-GRU_final        -> [1, 10, 13, 23, 26, 30, 36]  (suma=139, neparnih=3/7, niskih(≤19)=3/7, raspon=35)
-ENSEMBLE_best    -> [8, 15, 23, 25, 31, 34, 37]  (suma=173, neparnih=5/7, niskih(≤19)=2/7, raspon=29)
-ENSEMBLE_final   -> [1, 2, 10, 25, 26, 30, 36]  (suma=130, neparnih=2/7, niskih(≤19)=3/7, raspon=35)
+BiLSTM_best      -> [8, x, 23, y, 31, z, 37]  (suma=173, neparnih=5/7, niskih(≤19)=2/7, raspon=29)
+BiLSTM_final     -> [5, x, 10, y, 26, z, 34]  (suma=129, neparnih=3/7, niskih(≤19)=4/7, raspon=29)
+GRU_best         -> [7, x, 23, y, 31, z, 34]  (suma=168, neparnih=6/7, niskih(≤19)=2/7, raspon=27)
+GRU_final        -> [1, x, 13, y, 26, z, 36]  (suma=139, neparnih=3/7, niskih(≤19)=3/7, raspon=35)
+ENSEMBLE_best    -> [8, x, 23, y, 31, z, 37]  (suma=173, neparnih=5/7, niskih(≤19)=2/7, raspon=29)
+ENSEMBLE_final   -> [1, x, 10, y, 26, z, 36]  (suma=130, neparnih=2/7, niskih(≤19)=3/7, raspon=35)
